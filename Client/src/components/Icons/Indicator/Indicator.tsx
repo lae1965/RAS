@@ -1,8 +1,7 @@
-import { IndicatorColors } from '../../../constants';
 import styles from './Indicator.module.css';
 
 interface IndicatorProps extends React.HTMLAttributes<HTMLDivElement> {
-  color?: IndicatorColors;
+  color?: keyof typeof gradient;
 }
 
 const gradient = {
